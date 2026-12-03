@@ -106,9 +106,7 @@
             "reliability": "A"
           },
           "value": {
-            "hosts": [
-              "mx.attacker.example"
-            ]
+            "registered": false
           }
         },
         {

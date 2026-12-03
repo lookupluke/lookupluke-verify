@@ -4,7 +4,8 @@
     "https://w3id.org/security/multikey/v1"
   ],
   "assertionMethod": [
-    "did:web:fixtures.lookupluke.test#key-1"
+    "did:web:fixtures.lookupluke.test#key-1",
+    "did:web:fixtures.lookupluke.test#pq-key-1"
   ],
   "id": "did:web:fixtures.lookupluke.test",
   "verificationMethod": [
@@ -12,6 +13,12 @@
       "controller": "did:web:fixtures.lookupluke.test",
       "id": "did:web:fixtures.lookupluke.test#key-1",
       "publicKeyMultibase": "z6Mkr3bi9A5ZqnA17qYGbKu4oGh6JAv938rue75MinGCWfAv",
+      "type": "Multikey"
+    },
+    {
+      "controller": "did:web:fixtures.lookupluke.test",
+      "id": "did:web:fixtures.lookupluke.test#pq-key-1",
+      "publicKeyMultibase": "ukCT4tYucyhK0ZMTbQ7xqM4_rE16lvGh0D5rsXQJTr63keSM9nysCzJcLU6j4-XUEtOC9bljnHuNmevP_iw2x2ebzJJ2i7UqK1sJm9-My-G2sIPXT0_G4Ri-J9YA0UTZ_bjmW3iYwl5OdZCuFJantjJGmuSkVcVqkE7ZXR9Ph7iQM20V1Ye5JCAcgsww-oal_SAcyHBe8zEa1FelIp_ZEm96DOn8BAAyP877Cl9G_2UL8czp5J3_HBsY6f3mNqOoSdFWE3vxsjiykdoJapBudal34g18oxC2sSpSH22yEEkjd_NLmGqEBdYDD2OrYzCuevPCf-kSUfKyhLGQtgDlKTRM1XEfBo1nVGk1MBBqsLWVgOuIM62dxJEoQO8IQuEjP05D1XQ2ACmBXgyYhXg5n-O5C4alQGMAQ88aF501U7-zyKo2CxKKUvkKniesDCGMbDgEWn5z2tqqrgOzFVy2tAkgaUAkNHQmOfPD3DJAwIClvqW3_o5te_QMuXvO1rk1rdM4-5ymz6a1fE6xwrUHxg-tSx6iCsEJQLUOzsyJf98aUBRV0NQcMo-R_-xCRJojYszAXm_t1lI-TYUEwxSRK44mggP1_Sfm5srxiEixlTu3dXjwPfoSja5xLoSIqrV7dioPFbRVZfLSHUs5SGZd-xXWZCtawINxGO6C2fL0rxBtLFbI8U-GQrJWKom_n2_ufz6vhdyqBtFrVTitjiypqAg0oL0Hx9J3zAlWmPN0JTh8kx1qR667RSyoLQ-eL3gVfEddAMBMcEy8wUb-wcApeR0BvgohyimwycrjYJj0T94sJjn3qYRUyw99D0UfFV1Fm4COKgEGlvPzBuPf4aujiDQ4x_hMFEEDCmSeyUd1gzemwyjmF8jHZrPLjS113--8eSBdpAS0UTx-86uZMD-jtrEfvqKC9JiyncGlPTTqRnCXJLUqjoKb8UjtPZQdSGBEEuw9mEwHLWoBzruq19nUspuE6muG5-AJ7Kr6Ys_OSX_4MRhPwjjIRncpWBmsTWEVunKa6wRVQKvxBScRlsLR1ieCifVRcTsN-p8nMTmEOfYUKlixbYwWu-qajeTg2A5hTcHumS71wcOVaS6mly-AanntZiIPfKUZ-D1I3c9X5rj1ZQi5mBH8EF7DPzn6X1_ZMRSAdIow2LhjewKyuT0E95d3OouJiHLEWSXrt9C6REXTf7-H637O_uNQG-QyhYdklzrWMEPEoMJFv_Fupohid9eIWEvQxQUD7zd1PoVwJfvHoKvElK9hRIPCzDqiBJo3LsRbJo2ftuIQQXUKzO98M46SJu2DAp14HEIylYXyxGR8IOFO8tHHPvgjssWjBrCv8BK5QjBNaypG2aIP1CCjpFsGFiTQIJf64NcWPxVURvOza7lZJrqPFOgjPB5mzV5b6BtJ5KOF2I2F1vjBPxDuTGY-A9E3TvYh4qn3qPFtS9z99DfOtmTD13rfjeg2vGhq_ATVpKS0AoSIV8aiMmxobNAl_RvnTi7stDypPUwsHO1JP3uznswiZin1xsvItClG7gghd6egOAn_8abVj-HGGceByO-taW1JElg5rYXqQKaRkOUdQasrP2Faxo7oIF2-Nmy1m6IG-_bl9oQENVWffhI3GIyLwroH45YZLz3o5tUeGQNlsSt_FS5ORFXXUAQmEFlWT6-QER7J12fTUsKMXdgv5kCcCRzzPBEgrySxG6447uDRb2vxYiuu1NW_8Mdr7Z0yBSkvk9d6HNkzWfbxBVsRZ",
       "type": "Multikey"
     }
   ]

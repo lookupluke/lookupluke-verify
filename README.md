@@ -17,7 +17,8 @@ lookupluke-verify bundle.json
 ```
 ✓ VERIFIED  bundle.json
   ✓ 10 observations + case hash to Merkle root 3f9a1c…
-  ✓ signed by did:web:app.lookupluke.com (did:web:app.lookupluke.com#key-1)
+  ✓ signed by did:web:app.lookupluke.com (Ed25519; did:web:app.lookupluke.com#key-1)
+  ✓ signed by did:web:app.lookupluke.com (ML-DSA-44, post-quantum; did:web:app.lookupluke.com#pq-key-1)
   ✓ RFC 3161 time 2026-11-06T09:41:12+00:00 · TSA chain trusted
   ✓ OpenTimestamps: bitcoin [921874]
 ```
@@ -36,8 +37,12 @@ couldn't be read.
 
 1. **Integrity.** Every observation and the case record are hashed (RFC 8785 canonical JSON, SHA-256) into a Merkle
    tree; the root must equal the one in the credential. Change one character anywhere and this fails.
-2. **Issuer.** The credential is a W3C Verifiable Credential with a Data Integrity proof (`eddsa-jcs-2022`, Ed25519).
-   The key comes from the issuer's `did:web` document, fetched from the issuer's own domain or given with `--did`.
+2. **Issuer.** The credential is a W3C Verifiable Credential with Data Integrity proofs. From 2.0 it carries a proof
+   set: Ed25519 (`eddsa-jcs-2022`) and ML-DSA-44 (`mldsa44-jcs-2024`, FIPS 204, post-quantum, from W3C's
+   Quantum-Resistant Cryptosuites draft). Every proof present must hold; bundles from before 2.0 carry Ed25519 alone
+   and still verify. The keys come from the issuer's `did:web` document, fetched from the issuer's own domain or given
+   with `--did`. For an issuer known to sign post-quantum since a cutover, a bundle issued or anchored after it without
+   a valid post-quantum signature is reported (a removed proof, or an Ed25519 forgery).
 3. **Time.** An RFC 3161 timestamp from an independent timestamp authority over the Merkle root, with the authority's
    certificate chain checked against standard trust roots (add your own with `TSA_TRUSTED_ROOTS=roots.pem`).
 4. **Public anchor.** An OpenTimestamps proof over the same root: pending until a Bitcoin block includes it, then

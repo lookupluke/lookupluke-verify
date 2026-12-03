@@ -45,7 +45,11 @@ def _print(result: dict[str, Any], name: str) -> None:
     print(f"{mark(result['verified'])} {'VERIFIED' if result['verified'] else 'NOT VERIFIED'}  {name}")
     root = str(result.get("merkle_root") or "")
     print(f"  {mark(bool(result.get('hashes')))} {result.get('observations')} observations + case hash to Merkle root {root[:16]}…")
-    print(f"  {mark(bool(result.get('signed')))} signed by {result.get('issuer')} ({result.get('verification_method')})")
+    for signature in result.get("signatures") or [{"valid": False, "cryptosuite": None, "verification_method": None}]:
+        kind = {"eddsa-jcs-2022": "Ed25519", "mldsa44-jcs-2024": "ML-DSA-44, post-quantum"}.get(
+            str(signature.get("cryptosuite")), str(signature.get("cryptosuite")))
+        print(f"  {mark(bool(signature.get('valid')))} signed by {result.get('issuer')} "
+              f"({kind}; {signature.get('verification_method')})")
     print(f"  {mark(bool(timestamp.get('valid')))} RFC 3161 time {timestamp.get('time')} · TSA chain {timestamp.get('chain')}")
     if anchor:
         print(f"  {mark(bool(anchor.get('valid')))} OpenTimestamps: {anchor.get('status')} "

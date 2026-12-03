@@ -1,0 +1,208 @@
+{
+  "anchors": {
+    "openTimestamps": {
+      "covers": "credentialSubject.integrity.merkleRoot",
+      "proof": null,
+      "status": "unavailable"
+    }
+  },
+  "credential": {
+    "@context": [
+      "https://www.w3.org/ns/credentials/v2",
+      {
+        "@vocab": "https://lookupluke.com/ns/evidence#"
+      }
+    ],
+    "credentialSubject": {
+      "auditHead": {
+        "rowHash": "3e73359916e15a3f31aa002c0bdf5cceb04ea259ba1990f0d7f43b8eae4abf97",
+        "seq": 226
+      },
+      "case": {
+        "answer": null,
+        "app_version": "0.13.0-dev",
+        "authorization": null,
+        "case": {
+          "case_file": null,
+          "case_type": "fraud_triage",
+          "created_at": "2026-12-03T10:06:13+00:00",
+          "id": "97540727-a43d-4313-8f62-52f469c7a46d",
+          "playbook": "Fraud triage",
+          "status": "open",
+          "title": "paypa1-secure.com",
+          "updated_at": "2026-12-03T10:06:13+00:00"
+        },
+        "coverage": [],
+        "entities": [
+          {
+            "first_seen": "2026-12-03T10:06:13+00:00",
+            "kind": "domain",
+            "value": "paypa1-secure.com"
+          }
+        ],
+        "goals": {
+          "anonymity": "Anonymity",
+          "certificates": "Certificates",
+          "coverage": "Coverage",
+          "dns_and_mail": "DNS and mail",
+          "exposure": "Exposure",
+          "file_contents": "Contents",
+          "file_metadata": "File metadata",
+          "history": "History",
+          "impersonation": "Impersonation",
+          "mailbox": "Mailbox",
+          "network": "Network",
+          "phone_line": "Phone line",
+          "registration": "Registration",
+          "reputation": "Reputation",
+          "site": "Site",
+          "wallet_activity": "Wallet activity"
+        },
+        "integrity": {
+          "algorithm": "sha256",
+          "hash": "86f777e7ff87ec7d0809ab4837f404418363fc4cd74f002399bc3e7f19fff284"
+        },
+        "limitations": {
+          "disclaimer": "This report was produced by Lookup Luke from public sources at the time shown. Findings can change, sources can be wrong, and a score is an indicator, not proof. Verify independently before acting, and use only for the stated, lawful purpose.",
+          "gaps": []
+        },
+        "links": [],
+        "methodology": {
+          "ruleset": null,
+          "runs": [],
+          "sources": [
+            {
+              "key": "dns",
+              "name": "DNS records",
+              "reliability": "A"
+            },
+            {
+              "key": "rdap",
+              "name": "RDAP registry data",
+              "reliability": "A"
+            }
+          ]
+        },
+        "question": null,
+        "report_version": "7",
+        "rounds": [],
+        "summary": null,
+        "verdict": null
+      },
+      "custody": [
+        {
+          "action": "triage",
+          "actor": "4a7654065ad5995e",
+          "at": "2026-12-03T10:06:13.799477+00:00",
+          "rowHash": "3e73359916e15a3f31aa002c0bdf5cceb04ea259ba1990f0d7f43b8eae4abf97",
+          "seq": 226
+        }
+      ],
+      "id": "urn:uuid:97540727-a43d-4313-8f62-52f469c7a46d",
+      "integrity": {
+        "canonicalization": "RFC 8785 (JCS)",
+        "hash": "SHA-256",
+        "leafOrder": "observations by n, then the case",
+        "merkleRoot": "24e96beed368d647e2cb0ad1351feb26230c408046fd3c71bdd39ececf735ff3",
+        "tree": "RFC 6962"
+      },
+      "observations": [
+        {
+          "concept": {
+            "goal": "dns_and_mail",
+            "goal_label": "DNS and mail",
+            "goal_rank": 1,
+            "label": "Mail servers"
+          },
+          "credibility": 2,
+          "entity": {
+            "kind": "domain",
+            "value": "paypa1-secure.com"
+          },
+          "field": "mail_servers",
+          "grade": "A2",
+          "n": 1,
+          "observation_id": "7349bd61-ba21-48e3-89b9-3e26ecc55cad",
+          "observed_at": "2026-12-03T10:06:13+00:00",
+          "raw": {
+            "answer": []
+          },
+          "source": {
+            "key": "dns",
+            "name": "DNS records",
+            "reliability": "A"
+          },
+          "value": {
+            "value": []
+          }
+        },
+        {
+          "concept": {
+            "goal": "registration",
+            "goal_label": "Registration",
+            "goal_rank": 0,
+            "label": "Registered"
+          },
+          "credibility": 2,
+          "entity": {
+            "kind": "domain",
+            "value": "paypa1-secure.com"
+          },
+          "field": "registered",
+          "grade": "A2",
+          "n": 2,
+          "observation_id": "7cc92856-5315-4136-b500-2d5f00e26285",
+          "observed_at": "2026-12-03T10:06:13+00:00",
+          "raw": {
+            "status": 404
+          },
+          "source": {
+            "key": "rdap",
+            "name": "RDAP registry data",
+            "reliability": "A"
+          },
+          "value": {
+            "value": false
+          }
+        }
+      ],
+      "timestamp": {
+        "token": "MIIFYAYJKoZIhvcNAQcCoIIFUTCCBU0CAQMxDzANBglghkgBZQMEAgEFADBoBgsqhkiG9w0BCRABBKBZBFcwVQIBAQYDKgMEMDEwDQYJYIZIAWUDBAIBBQAEICTpa+7TaNZH4ssK0TUf6yYjDECARv08cb3Tns7Pc1/zAgEBGBUyMDI2MTIwMzEwMDYxMy45Njc2NlqgggMNMIIDCTCCAfGgAwIBAgIUeugPdIrWOn15Sxv1VXF7sFj3KCQwDQYJKoZIhvcNAQELBQAwKDEmMCQGA1UEAwwdbG9va3VwbHVrZS12ZXJpZnkgZml4dHVyZSBUU0EwHhcNMjYxMjAyMTAwNjEzWhcNNDYxMTI4MTAwNjEzWjAoMSYwJAYDVQQDDB1sb29rdXBsdWtlLXZlcmlmeSBmaXh0dXJlIFRTQTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAJ2iIftf07pQhuaHQ2jFDS9FZ8oACIe6OofjBMs/YDf2iU3DXxiEUmPqdMcFvKUAycXFIReeNyLiIvYMR9BpP6WMSTL12s0amiT1Ab0y703A90ZtdyCWmFABRFtIjOUxYwi4sorhCPUufwpH1ABfS1u6G43H/AR+8vIQdpjUn5tgJuA901gKLqxUopIf8zvKsbAZbCV+BJMXi9kT/avKEORxam/SoaQ5KI36xFqD1PgQtKYG0ZPmw7t6+tW+I8WzeMgq1O0sH2iqwstTfyId5UFLWOrRRBghMaomC8I2Qi0ClkTzgnW8qRCRsenw8xXXeeESY6D8zQjgPel2K1G0GEsCAwEAAaMrMCkwDwYDVR0TAQH/BAUwAwEB/zAWBgNVHSUBAf8EDDAKBggrBgEFBQcDCDANBgkqhkiG9w0BAQsFAAOCAQEAh7iRFYLAu8OT1KkBEMGGoYyMNnw+DzC071D4TbhEytH3ECms8pPOW2zQb/BzsemY8KIgkq3X0IWhmSR6YAFeinPfi7FZou1YXlaLC5ZLNnWi446xod0ZfE6qp7fx8eb6v8XmD15YbMVHsW68kpQEuY2Xd+K9RCcRXU/vZ3nT53YSJAvG4vVBLz0Zd6KKtHuRGPh6vl6BOXTh1e90Xt1S2reCgvZyLxwHrzUtnHxS+1r4NHsKPEJSUMvxsEruil8peXhwUl99WyL4G+aLgWfHHo/Bq+uwz6ZvzY6E8bfMOSNU+QXpP3t3IxGaDO6rupi4us1B7rwbWypJx2I/WIUvtDGCAbowggG2AgEBMEAwKDEmMCQGA1UEAwwdbG9va3VwbHVrZS12ZXJpZnkgZml4dHVyZSBUU0ECFHroD3SK1jp9eUsb9VVxe7BY9ygkMA0GCWCGSAFlAwQCAQUAoE0wGgYJKoZIhvcNAQkDMQ0GCyqGSIb3DQEJEAEEMC8GCSqGSIb3DQEJBDEiBCABdzNuYHtuNQ9o1bKfxPU7BfrD00PxBiSKTe+Yq1pyAjANBgkqhkiG9w0BAQEFAASCAQBdc3D9BnQHNSPRypMEgqXra/aT542H7U1aZPnoJmsLQdw+qncBuya656a5fadnsjaYNJA+UjGdR6vMhvSxBSMeNCwZSXY24oW+RkDKP1PFkE5ZcA8kmBW7OTUN0s1+TCiX3eZY2E5O9Mz6S0R5tRiWVMyqHgfevX/0eTmgIfTu94JMvrUdclJiLyGqAf9rTJqZi7L56+oGi9Cc1+6DRBZiwgh3RImhc57bochVKPZyfE/2rSqqV1TDFHvuR1sG/H0C8VVsnGtiJAvmnil/GB9tMgqwbt3b190mm3c3kIa+mcz3uqGRc8R+7xXXsJBJkidYIO7gfCR43l9AytWpF2AV",
+        "tsa": "https://tsa.test",
+        "type": "RFC3161"
+      },
+      "type": "OsintInvestigation"
+    },
+    "id": "urn:uuid:ced9f4a2-030d-4487-ae16-5740c3cf11a2",
+    "issuer": "did:web:fixtures.lookupluke.test",
+    "name": "OSINT evidence bundle: paypa1-secure.com",
+    "proof": [
+      {
+        "created": "2026-12-03T10:06:13Z",
+        "cryptosuite": "eddsa-jcs-2022",
+        "proofPurpose": "assertionMethod",
+        "proofValue": "zfx36faCMnQCTt9JMtAbHCBmNMbSCsEbGybXAQWzg6d9eH6AR81GLoQ8gRmdmBj8n6vS26oQd5RbnMVJBdKHpbaf",
+        "type": "DataIntegrityProof",
+        "verificationMethod": "did:web:fixtures.lookupluke.test#key-1"
+      },
+      {
+        "created": "2026-12-03T10:06:13Z",
+        "cryptosuite": "mldsa44-jcs-2024",
+        "proofPurpose": "assertionMethod",
+        "proofValue": "uiDhdOaYWlXzCV7Ss_bDupqE0v_o0I5QaFNKUHguIZhs6JEbAsOj5HcRGQ3nzm-DyUQrJC1lsAzwalmMDFWjwi0321epBCSLRIW2AxrMLJji9HtkmTULMjV5za5XvtZkpaTybuwMk56jJA2aq-ue--Ws6c8NFP5rnAcnkC5_6jX4BByE6sMsyDjQqWrerjjx2kTADEH3ybwCewj4tUVmOX8Pay4qAwktVzmrQ0vm1UfWS4QdDsgMF-pPn0IFgScvoLMrPH_Ci6vcNpyPbMv56-ba9nxIu-bYW21nhMyqliNwMe_jWudHvvPj6FYAkl6L7iTF8lte-gHJsDlQ39ylQnBu_COAVdW1s9PljONVRnVbBzpxLzRyPVAuDuTZzJAp7eo8El5GukjULh7fxox89iPXWDnLCjpmME9nGDNMXLD_1MBtKWx3UlB7h4Grii9ZRXAO77rIdRb9ix69UitkQCrXJulEWiimiv9_FPpDRIVI7FUHDrsuHXxYr431cHgLvf-DPSUuq7LIKtLUPmLCmRvx91Zpmt6CU8-GdX_g1LVmOOxjH4j_ONUUwLKr6Yrz7p2pkO7t-JOuDo7FC3w4fDAKcB4P_E72cvcdraK1__GDeW5WkN8h-v7BbuQ2Bm2qKUnrgdCK6pBlVil-HKcFB-P7ktbE5JcUPKrKlGBaUTzh-rTBPut9BqWRD7vNzYsdqCf10-iKIezj-fekRTxS3pwxxQ5XbRpFJFMNEltnd1C-DnOc30Y1Env5esRtI5nmnCXhIKm-K-XgBvrRG6rKodcqvGSAARR77TLS0CbA16zWztaE-93NDKHljnUz3YiueDjZVS8QnFzlu9PZbO5m8JoyWtWRxv7WGFeRw1rYB_S2uoIAyyxF3iwpFiT0IXlBOi1GTJ33Ia5t_7oP1FZQncpqUvyCbMGdIG_h7a4bKh9bdB0wEBsCVVHGHmsB5tv-wEkZ-dQ7ch3ckK48fyJn8B47CrK5PLN1nHCGH-0Lb95VojIJvIHHsZYDqLpZJnWwM_clRc8e7sRCAnjNTHYBSYLj0FIHzTCKjSZJZMM3hfgeVS_jH-cJRdfq-BUhypfyli9yQaO6OWUpMUhOUjjmyy35ukWXXZhhkImyeet-UEJuWUnvB1e1AocRgH6RpU5gBQtHtAPSZjK4t45y8KbE762nqEa87nhTw_lMj1eMJsejuh1sK6tDkPptT4bI3M9ffmAaDzhBjbUzj9c9YgZT053vYUBvXgeYnE0KGQCGz5TtAEisgmgpRqVEcebdxPSZIh9sAD2sEr-y2J5JUoDFSrCQWTU64-Pe_X7CeP5TsOEAmRCwY48o6Mgwc4WnZdlxPsVFbLzoexM1-xs1SJjIvlu9Qifb_mOo_qx4bTk4LHHOYz_lOe2ldTvglFwN48TYkEvV6w_N9bUKUqnmEDuDhtLkLlOy4Xd5oWqNyFyyr90kteZKdNEx945temGNR9ZCiqbqTjdTjQveQGJRxl_ch8g2bC2MJW48J6B54PklaoSKNUYL6t4yt9RY1UQLROeL9AB6r3enit5ZTO1UQkw7Y1qCtW-PcnJ9JYDWYN_3GKvwejuSY3cemasPEaNWzEaZiO7mnwas3YbAP9hmuseZQVncvCXgeOcKq-tlK0ORHxRXDmTtJgnSwUroDK7GW7SlTP1WAi5fphsqdXkX4qQs4m4A3FqF1aIAmJ_f8HwgZJKocgL4KrAu3SL9KGrY9CtM6fxJKI3B3B4gHzILCaS6eaGhrzjvvr9l1EgJRlvqUOQCgoAnnvW1KiepPH5yRE829uSM98BxKLREV-sUTg_QS2Lu97kkrttPewEleSgTi34G8gjGcldJm2Id3tNt8680jjBbPfhtWFxvScYIomWReSIug_UCJzZ3Fzi5ydc11PwWTeO_AsxbobZMq5XwOZAZ3b0UsK8u8SUNKnuc9VZl4UgqUcoWh4qprPUTLCvYL_Ws16U51VAP-8GOdn-Zc8BMAcir7qs0yRkWyqsZxiPUujntcvmJubGV13AHsKO8JzxQH3gmDLxbTyu2BMHs7H1TerW2XgztTmONuY5kPyewokG6o9SG-2LNSf0OZJzo3h02sERRqqnRFQHsMAtVdxuzFxiTCfj2I9TSMF3kcy3F0tiK7HHwkvfJ9ymd4KWCSgIbJXB25aixImuRwoNzS0sv0Was9VQE-qsUQBE_LWwLbVy66PGEdR-1eKc3VSsWa61jvmPx09GGhvBPEUe7cnsNg8zUaDVsUFdXW-dyZgLhuph9mr08ybkZcwPMCiEQ2cHGcB9biAbXmd7DZbb03disggGu7H2BxmDdr-Z9pZWqCcXUo2xGRrE_vXhbN5jdf3l1gIhVrtex4MPOqy0BdL1KSDmGV2UuiZLhco5uR9eZefHh2S2_EAdao0kKg7r7Xzx0t80KKXfFA5eKHwWp5cvpaiPoQ8u8cAQj38Hpj-BRTIHcMYus4dsXZT7936ZDGCBM8Fa_suA5PCxwqSttUcWx-_u-kDyfxWChutZ6Ck40XX0VeswZ8KISJdlWgrhsfBOgaq4IYhtWLe2xDWoK_9w87AHS46lSGn9tTxRizbCx8VO3DBFIptSGIe8E3saB22i9MDuYWMmvQWpVOWFHpAgjEWXIcZftiMwoXPF0H5R-natebYF5r0nAUnd0fOkThXH2U-1kyCFwZCohOD6MJXIlUidXj84XAruvqE0oYL88QUHE_qLhpKDefvQkGChBFLhnZ5sax1QB7KnlZJ3pSF-6_ePVNbM3k6T83_oR4lOu-n4t2w_MWMxbyrIOc6uN2zkOS6zPPJIf1iwLCwZs_AAZArVKqnpU58iw599iKVQiaN3ljeE4ANkVVLFHmYTxO1VrCvMG2axw1v2Sa8k9Zf5UgNxTeOLNXZFvjMRsxhEEhHMuijkQndlamAA04kSzaUAeSGW-VlG7UZo-Su_wkRHl4x62Id2iIs7fy3labxHAT7A0fJhnN08CnzpuayeA407kjE-D8C_ozgdFNAZDCd4zM_G_0qcbstXWNMkwCIRdRbNWgppRx259zuwQLQdqf1XncqoRhlFRIRSmhk_u7xujX5iEn0uoXXEJVRnaIHJl1MKfd_m-kKSeqz2czvjNTqQMJHSMyPkFQZW2MmZy21d70BgoXGigrMGFmk5qbnLGyzNjk7wYOFD5BTVlud4mOqKy01tnvCQ1EZWiVpKi55fT3_QAAAAAAAAAAAAAAAAAAABAjNEE",
+        "type": "DataIntegrityProof",
+        "verificationMethod": "did:web:fixtures.lookupluke.test#pq-key-1"
+      }
+    ],
+    "type": [
+      "VerifiableCredential",
+      "OsintEvidenceBundle"
+    ],
+    "validFrom": "2026-12-03T10:06:13Z"
+  },
+  "verify": {
+    "didDocument": "https://fixtures.lookupluke.test/.well-known/did.json",
+    "endpoint": "https://fixtures.lookupluke.test/api/v1/evidence/verify",
+    "offline": "pipx install lookupluke-verify && lookupluke-verify bundle.json"
+  }
+}

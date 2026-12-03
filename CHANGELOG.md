@@ -1,5 +1,19 @@
 # lookupluke-verify changelog
 
+## 2.0.0 (unreleased)
+
+- **Post-quantum signatures.** Checks ML-DSA-44 (`mldsa44-jcs-2024`, FIPS 204, from W3C Quantum-Resistant
+  Cryptosuites v1.0) beside Ed25519 (`eddsa-jcs-2022`). ML-DSA keys and signatures are multibase base64url (`u...`).
+- **Proof sets.** A credential's `proof` may be a list; every proof present must hold. One proof object (bundles
+  before 2.0) still verifies.
+- **Breaking:** bundles Lookup Luke issues from now on carry a proof set, which 1.x reports as unsigned. Upgrade.
+- New result fields: `signatures` (each proof's suite, key and validity) and `post_quantum`.
+- Downgrade check: for an issuer with a known post-quantum cutover, a bundle issued or anchored after it without a
+  valid post-quantum signature is not verified. No cutover is set yet for Lookup Luke; a later release sets it.
+- An unknown signature suite is reported and fails verification, instead of being ignored.
+- Requires `cryptography>=49` (ML-DSA with OpenSSL).
+- Examples rebuilt from real bundles: valid, before 2.0, and three tampered cases.
+
 ## 1.1.0 (2026-11-10)
 
 - First PyPI release
