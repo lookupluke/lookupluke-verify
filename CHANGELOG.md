@@ -1,6 +1,11 @@
 # lookupluke-verify changelog
 
-## 2.0.0 (unreleased)
+## 2.0.1 (2026-12-03)
+
+- Sets the post-quantum cutover for `did:web:app.lookupluke.com`: 2026-12-03, Bitcoin block 978,606. A bundle from
+  that issuer dated or anchored from then on must carry a valid ML-DSA-44 signature.
+
+## 2.0.0 (2026-12-03)
 
 - **Post-quantum signatures.** Checks ML-DSA-44 (`mldsa44-jcs-2024`, FIPS 204, from W3C Quantum-Resistant
   Cryptosuites v1.0) beside Ed25519 (`eddsa-jcs-2022`). ML-DSA keys and signatures are multibase base64url (`u...`).

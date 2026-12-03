@@ -5,7 +5,7 @@
     result["verified"]  # True only if every check passed
 """
 
-__version__ = "2.0.0"
+__version__ = "2.0.1"
 BUNDLE_FORMAT = "2"  # the evidence bundle format this release checks (2: proof sets; 1 still verifies)
 
 from lookupluke_verify.verify import key_from_did_document, key_from_did_documents, verify_package  # noqa: E402

@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "lookupluke-verify"
-version = "2.0.0"
+version = "2.0.1"
 description = "Verify Lookup Luke evidence bundles without trusting Lookup Luke: Merkle root, Ed25519 and ML-DSA-44 (post-quantum) signatures, RFC 3161 and OpenTimestamps."
 readme = "README.md"
 license = "Apache-2.0"

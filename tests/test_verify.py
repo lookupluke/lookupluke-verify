@@ -182,3 +182,9 @@ def test_cli_prints_each_signature(capsys: pytest.CaptureFixture[str]) -> None:
     out = capsys.readouterr().out
     assert "(Ed25519; did:web:fixtures.lookupluke.test#key-1)" in out
     assert "(ML-DSA-44, post-quantum; did:web:fixtures.lookupluke.test#pq-key-1)" in out
+
+
+def test_lookup_lukes_own_cutover_is_set() -> None:
+    from lookupluke_verify.verify import CUTOVERS
+
+    assert CUTOVERS["did:web:app.lookupluke.com"] == Cutover("2026-12-03", 978_606)

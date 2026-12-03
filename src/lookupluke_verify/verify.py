@@ -30,8 +30,11 @@ class Cutover:
     block: int
 
 
-# Known issuers' cutovers. Empty until Lookup Luke's API signs post-quantum; a release after that sets it.
-CUTOVERS: dict[str, Cutover] = {}
+# Known issuers' cutovers. Lookup Luke's beta started dual signing on 2026-12-03, when Bitcoin's tip was block
+# 978,605; every bundle it had issued before was countersigned the same day.
+CUTOVERS: dict[str, Cutover] = {
+    "did:web:app.lookupluke.com": Cutover("2026-12-03", 978_606),
+}
 from lookupluke_verify.timestamping import verify_rfc3161
 
 
